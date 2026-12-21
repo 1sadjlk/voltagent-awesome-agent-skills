@@ -1920,6 +1920,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[ParthJadhav/ios-marketing-capture](https://github.com/ParthJadhav/ios-marketing-capture)** - Captures localized SwiftUI screenshots with seeded demo data
 - **[bklit/bklit-ui](https://github.com/bklit/bklit-ui/tree/main/skills)** - Build, theme and migrate animated React charts with Bklit UI
 - **[websanya/drawio-diagrams](https://github.com/websanya/drawio-diagrams)** - Editable .drawio diagrams with orthogonal routing and native export
+- **[magicuidesign/magic-ui](https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui)** - Build animated React and Tailwind UIs with Magic UI
 
 </details>
 
