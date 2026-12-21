@@ -1934,6 +1934,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[RaphaelAI-OpenLab/og-social-card-audit](https://github.com/RaphaelAI-OpenLab/raphael-agent-skills/tree/main/skills/og-social-card-audit)** - Audit OpenGraph and Twitter cards, favicons and LCP images offline
 - **[komako-workshop/find-design-skills](https://github.com/komako-workshop/awesome-tested-design-skills/tree/main/skills/find-design-skills)** - Search and compare 800+ tested open-source design skills
 - **[Correr-Zhou/code2image-master](https://github.com/Correr-Zhou/code2image-master)** - Turn prompts into high-quality, editable artwork drawn with code
+- **[IvanRublev/qa-signoff](https://github.com/IvanRublev/qa-signoff)** - Playwright regression tests for heavy multi-role, multi-device web apps
 
 </details>
 
