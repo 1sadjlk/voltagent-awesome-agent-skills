@@ -1911,6 +1911,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[meta-quest/agentic-tools](https://github.com/meta-quest/agentic-tools)** - 44 Meta Quest and Horizon OS skills with metavr CLI
 - **[Derrors/iphone-control](https://github.com/Derrors/iphone-control/tree/main/skills/iphone-control)** - Control real iPhones and iPads over USB or Wi-Fi
 - **[revylai/revyl-cli](https://github.com/RevylAI/revyl-cli/tree/main/skills/revyl-cli)** - Run and verify apps on cloud iOS and Android devices
+- **[Qovery/qovery-skills](https://github.com/Qovery/qovery-skills)** - Deploy and troubleshoot Kubernetes apps in your cloud with Qovery
 
 </details>
 
