@@ -1928,6 +1928,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[magicuidesign/magic-ui](https://github.com/magicuidesign/magicui/tree/main/skills/magic-ui)** - Build animated React and Tailwind UIs with Magic UI
 - **[ivan-magda/swift-security-skill](https://github.com/ivan-magda/swift-security-skill/tree/main/swift-security-expert)** - Keychain, biometrics, CryptoKit and Secure Enclave for Apple platforms
 - **[ivan-magda/mobile-design-skills](https://github.com/ivan-magda/mobile-design-skills)** - Platform-native iOS and Android UI design that doesn't look AI-generated
+- **[LumioGames/vibe-game-publishing](https://github.com/LumioGames/vibe-game-publishing)** - Plan indie game launches across 20 global platforms
 
 </details>
 
