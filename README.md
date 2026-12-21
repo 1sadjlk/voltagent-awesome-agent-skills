@@ -2140,8 +2140,6 @@ Agent skills can include prompt injections, tool poisoning, hidden malware paylo
 
 ## Skills Paths for Other AI Coding Assistants
 
-- [SkillSignal Cross-Agent Converter](https://skill-signal.org/tools/converter) - Convert skills and rules between coding assistants
-
 | Tool | Project Path | Global Path | Official Docs |
 |------|-------------|-------------|---------------|
 | Antigravity | `.agents/skills/` | `~/.gemini/config/skills/` | [Antigravity Skills](https://antigravity.google/docs/skills) |
@@ -2152,7 +2150,6 @@ Agent skills can include prompt injections, tool poisoning, hidden malware paylo
 | GitHub Copilot | `.github/skills/` | `~/.copilot/skills/` | [Copilot Skills](https://docs.github.com/en/copilot/concepts/agents/about-agent-skills) |
 | OpenCode | `.opencode/skills/` | `~/.config/opencode/skills/` | [OpenCode Skills](https://opencode.ai/docs/skills) |
 | Windsurf | `.windsurf/skills/` | `~/.codeium/windsurf/skills/` | [Windsurf Cascade Skills](https://docs.windsurf.com/windsurf/cascade/skills) |
-| [mblode/agent-skills](https://github.com/mblode/agent-skills) | Nobody ships AI slop on purpose. These skills make sure you don't. UI audits, typography, docs, PR review, and releases. `npx skills add mblode/agent-skills` |
 
 
 ## Skill Quality Standards
