@@ -1608,6 +1608,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[danfeistar/house-skills-kit](https://github.com/danfeistar/house-skills-kit)** - Role-based real estate workflows and calculators for Chinese teams
 - **[kaitoInfra/twitterapi-io](https://github.com/kaitoInfra/twitterapi-io/tree/main/skills/twitterapi-io)** - X/Twitter search, profiles, followers, trends and posting, no OAuth
 - **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip/tree/main/skills/autoclip)** - Cut long videos into vertical short clips locally via CLI/MCP
+- **[naheel0/dev-skills](https://github.com/naheel0/dev-skills)** - Plan, draft, humanize and audit dev.to posts
 
 </details>
 
