@@ -1539,7 +1539,6 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[aaron-he-zhu/aaron-marketing-skills](https://github.com/aaron-he-zhu/aaron-marketing-skills)** - 69 marketing skills across SEO/GEO, influencer, paid ads, and email on one shared contract, with 5 benchmark-driven auditor gates (CORE-EEAT, CITE, C³, ROAS, SEND) and keyless data connectors
 - **[gooseworks-ai/goose-skills](https://github.com/gooseworks-ai/goose-skills)** - 125 growth and GTM skills: ads, content, lead gen, SEO
 - **[sergebulaev/linkedin-skills](https://github.com/sergebulaev/linkedin-skills)** - LinkedIn marketing skills: viral hooks, comment drafting, algorithm audit, humanizer
-- **[Harmix/open-stanley](https://github.com/Harmix/open-stanley)** - Open-source AI head of content: drafts LinkedIn and X posts in your voice from your own meetings and notes, checks each draft before you post, and runs the daily routine as scheduled tasks
 - **[Vladimir-Human/humanizer-ru](https://github.com/Vladimir-Human/humanizer-ru)** - Rewrites AI-written Russian text while preserving numbers, dates, and names
 - **[Bomx/distribb-skill](https://github.com/Bomx/distribb-skill)** - SEO articles, keyword research, CMS publishing, high-DR backlink exchange
 - **[Citlyze/citlyze-skills](https://github.com/citlyze/citlyze-skills)** - AI search visibility skills from the Citlyze team: window-over-window visibility reports, citation gap analysis, prompt audits, and action plans via the Citlyze MCP server, plus a standalone AEO page audit that grades any URL without an account
@@ -1581,7 +1580,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[dreammis/youtube-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/youtube-upload)** - Upload and schedule YouTube videos
 - **[dreammis/zhihu-upload](https://github.com/dreammis/social-auto-upload/tree/main/skills/zhihu-upload)** - Publish articles and videos to Zhihu
 - **[checkout-page/ecommerce-skills](https://github.com/checkout-page/ecommerce-skills)** - 19 research-based skills for ecommerce pricing, discounts, and checkout
-- **[shalintripathi/saas-marketing-agents](https://github.com/shalintripathi/saas-marketing-agents)** - B2B SaaS marketing team: 90 agents, one orchestrator
+- **[shalintripathi/saas-marketing-agents](https://github.com/shalintripathi/saas-marketing-agents)** - B2B SaaS marketing team: 97 agents, one orchestrator
 - **[emotixco/claude-skills-founder](https://github.com/emotixco/claude-skills-founder)** - Validate ideas, research competitors, price, pitch, and plan launches.
 - **[karero/croftweaver](https://github.com/karero/croftweaver)** - Builds small-business websites, then keeps improving their SEO and GEO
 - **[harshmaur/apify-reddit-scraper](https://github.com/apify/awesome-skills/tree/main/skills/apify-reddit-scraper)** - Scrape Reddit posts, comments and subreddits without an API key
@@ -1607,6 +1606,10 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[PopostAI/popost](https://github.com/PopostAI/popost/tree/main/skills/popost)** - Remake viral social videos and carousels with editable projects
 - **[Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform)** - Audit short videos and research trends across social platforms
 - **[danfeistar/house-skills-kit](https://github.com/danfeistar/house-skills-kit)** - Role-based real estate workflows and calculators for Chinese teams
+- **[kaitoInfra/twitterapi-io](https://github.com/kaitoInfra/twitterapi-io/tree/main/skills/twitterapi-io)** - X/Twitter search, profiles, followers, trends and posting, no OAuth
+- **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip/tree/main/skills/autoclip)** - Cut long videos into vertical short clips locally via CLI/MCP
+- **[naheel0/dev-skills](https://github.com/naheel0/dev-skills)** - Plan, draft, humanize and audit dev.to posts
+- **[Harmix/open-stanley](https://github.com/Harmix/open-stanley)** - Drafts LinkedIn and X posts in your voice from meetings
 
 </details>
 
@@ -1699,6 +1702,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md)** - Train local writing-style adapters and draft text through MCP
 - **[JasperLin2333/yuanxing](https://github.com/JasperLin2333/yuanxing)** - Interactive AI prototyping workbench with flow canvas and PRD
 - **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** - Agent workflows for creator research, course planning, and prototyping
+- **[huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** - Self-evolving Obsidian second brain with 49 skills and verification
 
 </details>
 
@@ -1798,7 +1802,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[d1vai/d1v](https://github.com/d1vai/d1v-cli/blob/main/skills/d1v/SKILL.md)** - Deploy web projects with verified previews and confirmed production releases
 - **[kensaurus/skills](https://github.com/kensaurus/skills)** - Ready-made playbooks your coding agent auto-triggers
 - **[saleh-alhaddad/itqan-engineering](https://github.com/saleh-alhaddad/itqan-engineering)** - Full software-engineering lifecycle in 12 skills: a resumable orchestrator plus spec, plan, TDD build, verify, five-axis review, security, and release — with approval gates before code and evidence before "done"
-- **[hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md)** - Lint agent instructions for ambiguous tools and missing bounds
+- **[hermes-labs-ai/lintlang](https://github.com/hermes-labs-ai/lintlang/blob/main/.agents/skills/lintlang/SKILL.md)** - Find conflicting agent instructions and unbounded retries before runtime
 - **[fishzjp/qa-skills](https://github.com/fishzjp/qa-skills)** - QA engineering for AI coding agents: full lifecycle, measured gains
 - **[UiPath/check-skill](https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/check-skill)** - Measures whether a Claude Code skill triggers: precision and recall
 - **[lukstei/slop-grader](https://github.com/lukstei/slop-grader)** - Rule-based CLI tool powered by TypeSafe Jev that evaluates documents against custom rulesets, producing document scores and line-by-line violation flags to guide auto-fixing with an AI agent
@@ -1809,7 +1813,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[ollygarden/opentelemetry-agent-skills](https://github.com/ollygarden/opentelemetry-agent-skills)** - Vendor-neutral OpenTelemetry skills: SDKs, Collector, OTTL, semantic conventions
 - **[szarkans/multi](https://github.com/szarkans/multi)** - several models review the same code, one merged report
 - **[gongdear/cline-pilot](https://github.com/gongdear/cline-pilot)** - Delegate coding tasks to Cline CLI with context management
-- **[hermes-labs-ai/little-canary](https://github.com/hermes-labs-ai/little-canary/blob/main/.agents/skills/little-canary/SKILL.md)** - Screen inbound text with a sacrificial canary
+- **[hermes-labs-ai/little-canary](https://github.com/hermes-labs-ai/little-canary/blob/main/.agents/skills/little-canary/SKILL.md)** - Screen untrusted text for prompt injection before the primary model
 - **[allxsmith/bestax](https://github.com/allxsmith/bestax/tree/main/skills)** - Build Bulma React pages, forms, and themes with Bestax
 - **[marvkr/better-design](https://github.com/marvkr/better-design/tree/main/skills/better-design)** - Build and review interfaces with Better Design design systems
 - **[UiPath/task](https://github.com/UiPath/coder_eval/tree/main/plugins/coder-eval/skills/task)** - Turns plain English into validated eval tasks for coding agents
@@ -1907,6 +1911,10 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[441777523/setup-gemini-hub](https://github.com/441777523/gemini-local-master-hub/tree/main/skills/setup-gemini-hub)** - Interactive setup and agent scanner for Gemini Local Master Hub
 - **[nia-teams/agent-bridge](https://github.com/nia-teams/agent-bridge)** - Connect local AI coding CLIs to multi-user team chats.
 - **[komako-workshop/stringers](https://github.com/komako-workshop/stringers/tree/main/skills/stringers)** - Research mobile apps and run local App Store preflight
+- **[meta-quest/agentic-tools](https://github.com/meta-quest/agentic-tools)** - 44 Meta Quest and Horizon OS skills with metavr CLI
+- **[Derrors/iphone-control](https://github.com/Derrors/iphone-control/tree/main/skills/iphone-control)** - Control real iPhones and iPads over USB or Wi-Fi
+- **[revylai/revyl-cli](https://github.com/RevylAI/revyl-cli/tree/main/skills/revyl-cli)** - Run and verify apps on cloud iOS and Android devices
+- **[Qovery/qovery-skills](https://github.com/Qovery/qovery-skills)** - Deploy and troubleshoot Kubernetes apps in your cloud with Qovery
 
 </details>
 
@@ -1957,6 +1965,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[muqsitnawaz/mq](https://github.com/muqsitnawaz/mq/tree/main/skills/mq)** - Query document structure, then read only the sections you need
 - **[NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste/tree/master/skills/gpt-with-taste)** - Plain-language coding rules and judgment calibration for GPT-6.2
 - **[avalonreset/cto-legends](https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md)** - Single-skill CLI router loading isolated agent modules on demand
+- **[tinyfish-io/use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish)** - Search the web, read pages, and automate websites
 
 </details>
 
@@ -2062,6 +2071,9 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[tasteray/elicitation](https://github.com/tasteray/skills/tree/main/elicitation)** - Uncover user values and taste through natural conversation
 - **[tasteray/recommendations](https://github.com/tasteray/skills/tree/main/recommendations)** - Explained, taste-matched recommendations across movies, books, and games
 - **[felipealvarenga/fintech-skills](https://github.com/felipealvarenga/fintech-skills)** - 13 fintech engineering skills with vectors and measured evals
+- **[yuzhang-zhong/roblox-style-video](https://github.com/yuzhang-zhong/roblox-style-video/tree/main/skills/roblox-style-video)** - Plan vertical Roblox shorts and preview character proportions locally
+- **[coinpaprika/skills](https://github.com/coinpaprika/skills)** - Crypto market and on-chain DEX data via CoinPaprika and DexPaprika
+- **[DannylydST/sorftime-seller-agent](https://github.com/DannylydST/sorftime-seller-agent)** - Product research MCP skill for Amazon, Walmart, TikTok, 1688
 
 </details>
 
