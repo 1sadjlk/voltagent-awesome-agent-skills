@@ -1915,6 +1915,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Derrors/iphone-control](https://github.com/Derrors/iphone-control/tree/main/skills/iphone-control)** - Control real iPhones and iPads over USB or Wi-Fi
 - **[revylai/revyl-cli](https://github.com/RevylAI/revyl-cli/tree/main/skills/revyl-cli)** - Run and verify apps on cloud iOS and Android devices
 - **[Qovery/qovery-skills](https://github.com/Qovery/qovery-skills)** - Deploy and troubleshoot Kubernetes apps in your cloud with Qovery
+- **[yinnho/diting](https://github.com/yinnho/diting)** - Rust web engine for agents: rendering, search, extraction, no Chromium
 
 </details>
 
