@@ -214,6 +214,7 @@ Production-grade Agent Skills for every major test automation framework, maintai
 - **[testmu-ai/xunit-skill](https://github.com/LambdaTest/agent-skills/tree/main/xunit-skill)** - Generate xUnit.net tests in C# with Fact/Theory and FluentAssertions
 - **[testmu-ai/accessibility-skill](https://github.com/LambdaTest/agent-skills/tree/main/accessibility-skill)** - Add WCAG accessibility scans to Selenium, Playwright and Cypress tests
 - **[testmu-ai/rook-skill](https://github.com/LambdaTest/agent-skills/tree/main/rook-skill)** - Test, evaluate and red-team AI agents with Rook CLI
+- **[testmu-ai/embody](https://github.com/LambdaTest/embody/tree/main/.agents/skills/embody)** - Lease real phones, Macs and Linux desktops for agents
 
 </details>
 
