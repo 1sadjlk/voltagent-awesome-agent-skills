@@ -2071,6 +2071,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[felipealvarenga/fintech-skills](https://github.com/felipealvarenga/fintech-skills)** - 13 fintech engineering skills with vectors and measured evals
 - **[yuzhang-zhong/roblox-style-video](https://github.com/yuzhang-zhong/roblox-style-video/tree/main/skills/roblox-style-video)** - Plan vertical Roblox shorts and preview character proportions locally
 - **[coinpaprika/skills](https://github.com/coinpaprika/skills)** - Crypto market and on-chain DEX data via CoinPaprika and DexPaprika
+- **[DannylydST/sorftime-seller-agent](https://github.com/DannylydST/sorftime-seller-agent)** - Product research MCP skill for Amazon, Walmart, TikTok, 1688
 
 </details>
 
