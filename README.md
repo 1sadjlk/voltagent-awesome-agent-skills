@@ -1966,6 +1966,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste/tree/master/skills/gpt-with-taste)** - Plain-language coding rules and judgment calibration for GPT-6.2
 - **[avalonreset/cto-legends](https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md)** - Single-skill CLI router loading isolated agent modules on demand
 - **[tinyfish-io/use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish)** - Search the web, read pages, and automate websites
+- **[shifulegend/claude-ready](https://github.com/shifulegend/claude-ready/tree/main/skills/claude-ready)** - Audits a repo, then writes CLAUDE.md, rules, permissions, and hooks
 
 </details>
 
