@@ -2092,6 +2092,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Jezue/fitatu-diary](https://github.com/Jezue/fitatu_library/tree/main/skills/fitatu-diary)** - Log meals and check calories in the Fitatu calorie counter
 - **[vike-io/vike-data-cli](https://github.com/vike-io/vike-data-cli)** - Hyperliquid, Polymarket, CEX perps and wallet data for agents
 - **[ocluf/papergarden](https://github.com/ocluf/papergarden-mcp/tree/main/skills/papergarden)** - Make and print a personalized illustrated book
+- **[chainstacklabs/chainstack](https://github.com/chainstacklabs/mcp-server/tree/main/skills/chainstack)** - Deploy and manage blockchain nodes across 70+ protocols via MCP
 
 </details>
 
