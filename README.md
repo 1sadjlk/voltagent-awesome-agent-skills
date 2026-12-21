@@ -2129,11 +2129,6 @@ Skills in this list are curated, not audited. They may be updated, modified, or 
 
 Before installing or using any Agent Skill, review potential security risks and validate the source yourself.
 
-Recommended tools:
-
-- [Synk Skill Security Scanner](https://github.com/snyk/agent-scan)
-- [Agent Trust Hub](https://ai.gendigital.com/agent-trust-hub)
-
 Agent skills can include prompt injections, tool poisoning, hidden malware payloads, or unsafe data handling patterns. Always review the code and use skills at your own discretion.
 
 
