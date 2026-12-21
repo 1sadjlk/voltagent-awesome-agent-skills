@@ -2091,6 +2091,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[DannylydST/sorftime-seller-agent](https://github.com/DannylydST/sorftime-seller-agent)** - Product research MCP skill for Amazon, Walmart, TikTok, 1688
 - **[Jezue/fitatu-diary](https://github.com/Jezue/fitatu_library/tree/main/skills/fitatu-diary)** - Log meals and check calories in the Fitatu calorie counter
 - **[vike-io/vike-data-cli](https://github.com/vike-io/vike-data-cli)** - Hyperliquid, Polymarket, CEX perps and wallet data for agents
+- **[ocluf/papergarden](https://github.com/ocluf/papergarden-mcp/tree/main/skills/papergarden)** - Make and print a personalized illustrated book
 
 </details>
 
