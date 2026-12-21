@@ -1610,6 +1610,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip/tree/main/skills/autoclip)** - Cut long videos into vertical short clips locally via CLI/MCP
 - **[naheel0/dev-skills](https://github.com/naheel0/dev-skills)** - Plan, draft, humanize and audit dev.to posts
 - **[Harmix/open-stanley](https://github.com/Harmix/open-stanley)** - Drafts LinkedIn and X posts in your voice from meetings
+- **[ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots)** - Designs localized App Store and Google Play screenshot sets
 
 </details>
 
