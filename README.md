@@ -2093,6 +2093,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[vike-io/vike-data-cli](https://github.com/vike-io/vike-data-cli)** - Hyperliquid, Polymarket, CEX perps and wallet data for agents
 - **[ocluf/papergarden](https://github.com/ocluf/papergarden-mcp/tree/main/skills/papergarden)** - Make and print a personalized illustrated book
 - **[chainstacklabs/chainstack](https://github.com/chainstacklabs/mcp-server/tree/main/skills/chainstack)** - Deploy and manage blockchain nodes across 70+ protocols via MCP
+- **[auraflaa/yolf](https://github.com/auraflaa/yolf/tree/main/skills/yolf)** - Training-free adaptive small-object detection for high-resolution imagery
 
 </details>
 
