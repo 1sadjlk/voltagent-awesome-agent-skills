@@ -30,15 +30,6 @@
 
 </div>
 
-<p align="center">
-  <a href="https://www.star-history.com/voltagent/awesome-agent-skills">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=VoltAgent/awesome-agent-skills&type=rank&theme=dark" />
-      <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/badge?repo=VoltAgent/awesome-agent-skills&type=rank" />
-      <img alt="Star History Rank" src="https://api.star-history.com/badge?repo=VoltAgent/awesome-agent-skills&type=rank" />
-    </picture>
-  </a>
-</p>
 
 # Awesome Agent Skills
 
@@ -1615,6 +1606,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[PopostAI/popost](https://github.com/PopostAI/popost/tree/main/skills/popost)** - Remake viral social videos and carousels with editable projects
 - **[Virlo-AI/openshortform](https://github.com/Virlo-AI/openshortform)** - Audit short videos and research trends across social platforms
 - **[danfeistar/house-skills-kit](https://github.com/danfeistar/house-skills-kit)** - Role-based real estate workflows and calculators for Chinese teams
+- **[kaitoInfra/twitterapi-io](https://github.com/kaitoInfra/twitterapi-io/tree/main/skills/twitterapi-io)** - X/Twitter search, profiles, followers, trends and posting, no OAuth
 
 </details>
 
@@ -1707,6 +1699,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[jordan-gibbs/prosode](https://github.com/jordan-gibbs/prosode/blob/main/skills/prosode/SKILL.md)** - Train local writing-style adapters and draft text through MCP
 - **[JasperLin2333/yuanxing](https://github.com/JasperLin2333/yuanxing)** - Interactive AI prototyping workbench with flow canvas and PRD
 - **[AlphaMao1/AlphaMao_Skills](https://github.com/AlphaMao1/AlphaMao_Skills)** - Agent workflows for creator research, course planning, and prototyping
+- **[huytieu/COG-second-brain](https://github.com/huytieu/COG-second-brain)** - Self-evolving Obsidian second brain with 49 skills and verification
 
 </details>
 
@@ -1915,6 +1908,9 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[441777523/setup-gemini-hub](https://github.com/441777523/gemini-local-master-hub/tree/main/skills/setup-gemini-hub)** - Interactive setup and agent scanner for Gemini Local Master Hub
 - **[nia-teams/agent-bridge](https://github.com/nia-teams/agent-bridge)** - Connect local AI coding CLIs to multi-user team chats.
 - **[komako-workshop/stringers](https://github.com/komako-workshop/stringers/tree/main/skills/stringers)** - Research mobile apps and run local App Store preflight
+- **[meta-quest/agentic-tools](https://github.com/meta-quest/agentic-tools)** - 44 Meta Quest and Horizon OS skills with metavr CLI
+- **[Derrors/iphone-control](https://github.com/Derrors/iphone-control/tree/main/skills/iphone-control)** - Control real iPhones and iPads over USB or Wi-Fi
+- **[revylai/revyl-cli](https://github.com/RevylAI/revyl-cli/tree/main/skills/revyl-cli)** - Run and verify apps on cloud iOS and Android devices
 
 </details>
 
@@ -1965,6 +1961,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[muqsitnawaz/mq](https://github.com/muqsitnawaz/mq/tree/main/skills/mq)** - Query document structure, then read only the sections you need
 - **[NB-Corp/gpt-with-taste](https://github.com/NB-Corp/gpt-with-taste/tree/master/skills/gpt-with-taste)** - Plain-language coding rules and judgment calibration for GPT-6.2
 - **[avalonreset/cto-legends](https://github.com/avalonreset/cto-legends/blob/main/cto_legends/SKILL.md)** - Single-skill CLI router loading isolated agent modules on demand
+- **[tinyfish-io/use-tinyfish](https://github.com/tinyfish-io/tinyfish-cookbook/tree/main/skills/use-tinyfish)** - Search the web, read pages, and automate websites
 
 </details>
 
