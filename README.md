@@ -1617,6 +1617,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[Harmix/open-stanley](https://github.com/Harmix/open-stanley)** - Drafts LinkedIn and X posts in your voice from meetings
 - **[ParthJadhav/app-store-screenshots](https://github.com/ParthJadhav/app-store-screenshots)** - Designs localized App Store and Google Play screenshot sets
 - **[Sequenzy/sequenzy-email-marketing](https://github.com/Sequenzy/skills/tree/main/skills/sequenzy-email-marketing)** - Manage Sequenzy campaigns, sequences, subscribers, and transactional email
+- **[openclips/skills](https://github.com/openclips/skills)** - Multi-model video ads, reels, and carousels with Brand Memory
 
 </details>
 
