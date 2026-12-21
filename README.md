@@ -1931,6 +1931,7 @@ Official skills published by Cypress to help create, maintain, understand, and f
 - **[ivan-magda/mobile-design-skills](https://github.com/ivan-magda/mobile-design-skills)** - Platform-native iOS and Android UI design that doesn't look AI-generated
 - **[LumioGames/vibe-game-publishing](https://github.com/LumioGames/vibe-game-publishing)** - Plan indie game launches across 20 global platforms
 - **[RaphaelAI-OpenLab/og-social-card-audit](https://github.com/RaphaelAI-OpenLab/raphael-agent-skills/tree/main/skills/og-social-card-audit)** - Audit OpenGraph and Twitter cards, favicons and LCP images offline
+- **[komako-workshop/find-design-skills](https://github.com/komako-workshop/awesome-tested-design-skills/tree/main/skills/find-design-skills)** - Search and compare 800+ tested open-source design skills
 
 </details>
 
