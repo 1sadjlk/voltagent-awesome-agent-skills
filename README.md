@@ -1,6 +1,6 @@
 
 <a href="https://github.com/VoltAgent/voltagent">
-     <img width="1500" alt="Official Agent Skills by VoltAgent for Claude Code, Codex, Gemini, Grok and other AI coding tools" src="./assets/official-agent-skills.png" />
+     <img width="1500" alt="Official Agent Skills by VoltAgent for Claude Code, Codex, Gemini, Grok and other AI coding tools" src="./assets/official-agent-skills.svg" />
 </a>
 
 
